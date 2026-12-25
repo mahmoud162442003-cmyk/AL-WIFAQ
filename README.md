@@ -1,4 +1,4 @@
-[Uploading admin (11).html…]()
+[admin (11).html](https://github.com/user-attachments/files/36847624/admin.11.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
